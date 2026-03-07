@@ -7,6 +7,7 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public record Results(
+		
 		@JsonAlias("results") List<BookData> bookDataList
 	) {
 }
