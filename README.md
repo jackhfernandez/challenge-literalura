@@ -8,7 +8,7 @@ Catálogo de libros interactivo desarrollado con Spring Boot. Consume la API pú
 
 ## Demo
 
-![Demo consola](../assets/demo-backend-consola.gif)
+![Demo consola](assets/demo-backend-consola.gif)
 
 ---
 
